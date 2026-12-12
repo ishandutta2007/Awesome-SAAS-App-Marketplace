@@ -180,7 +180,7 @@
     
     <!-- Decorative separator line -->
     <g opacity="0.4">
-      <line x1="450" y2="0" x2="750" y1="0" y2="0" stroke="url(#titleGradient)" stroke-width="3" stroke-linecap="round">
+      <line x1="450" y1="215" x2="750" y2="215" stroke="url(#titleGradient)" stroke-width="3" stroke-linecap="round">
         <animate attributeName="x1" values="450;400;450" dur="3s" repeatCount="indefinite" />
         <animate attributeName="x2" values="750;800;750" dur="3s" repeatCount="indefinite" />
       </line>
