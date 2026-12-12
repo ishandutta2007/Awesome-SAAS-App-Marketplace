@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-SAAS-App-Marketplace?style=flat-square&color=green" alt="License"/>
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-SAAS-App-Marketplace?style=flat-square&color=orange" alt="Last Commit"/>
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
@@ -110,6 +111,33 @@ This list is curated for informational purposes only. Pricing, free-tier limits,
 <div align="center">
 
 **⭐ Star this repo if you find it useful!** · **🍴 Fork to curate your own list** · **🐛 Report issues** · **💡 Suggest additions**
+
+Made with ❤️ by [ishandutta2007](https://github.com/ishandutta2007)
+
+</div>
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-SAAS-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-SAAS-App-Marketplace&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+If you find this curated list valuable, please consider supporting it:
+
+- ⭐ **Star** this repository to show your appreciation
+- 🍴 **Fork** it to create your own curated collection
+- 🔗 **Share** it with colleagues and peers who might benefit
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to fuel more open-source curation
+
+Your support helps maintain and expand this resource for the entire SaaS ecosystem community!
+
+---
+
+<div align="center">
 
 Made with ❤️ by [ishandutta2007](https://github.com/ishandutta2007)
 
