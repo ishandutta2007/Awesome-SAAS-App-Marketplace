@@ -44,9 +44,9 @@ The **SaaS App Marketplace & Integration Ecosystem** sector is estimated at **$4
 
 ## 🏗️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repository's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repository's stargazers page.*
 
-| # | Project | ⭐ Stars | Description |
+| # | Project | ⭐ GitHub_Stars | Description |
 |---|---------|---------|-------------|
 | 1 | **[n8n](https://github.com/n8n-io/n8n)** | [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | Fair-code workflow automation platform with 400+ app nodes and community templates widely embedded or self-hosted to power multi-app SaaS ecosystems. |
 | 2 | **[Backstage](https://github.com/backstage/backstage)** | [![GitHub Repo stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers) | CNCF incubating Developer Portal and internal service/app marketplace with rich plugin ecosystem, software catalogs, and self-service templates. |
@@ -72,7 +72,7 @@ The **SaaS App Marketplace & Integration Ecosystem** sector is estimated at **$4
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Use Case |
+| Project | ⭐ GitHub_Stars | Use Case |
 |---------|---------|----------|
 | **[Discourse](https://github.com/discourse/discourse)** | [![GitHub Repo stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers) | Developer community forums, app showcase threads, partner ecosystem discussions |
 | **[Docusaurus](https://github.com/facebook/docusaurus)** | [![GitHub Repo stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers) | Developer documentation portals, OAuth app submission guidelines, API references |
@@ -95,7 +95,7 @@ Contributions welcome! 🎉
 
 - ✅ One entry per platform/project
 - ✅ Verify pricing/free-tier info from official sources
-- ✅ Include star badges for OSS projects (auto-updating via shields.io)
+- ✅ Include Stars_Badges for OSS projects (auto-updating via shields.io)
 - ✅ Keep emojis consistent with category
 - ❌ No affiliate/referral links
 - ❌ No unverified claims
